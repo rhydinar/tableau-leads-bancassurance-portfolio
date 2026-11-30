@@ -20,15 +20,10 @@ Provides a high-level overview of portfolio health, total leads, conversion rate
 | Metrics Name | Definition |
 | :---- | :---- |
 | Total Leads | Count of distinct leads created in the period |
-| \--- | \--- |
 | Conversion Rate (%) | Ratio of approved policies to total leads |
-| \--- | \--- |
 | Total Customers | Count of distinct customer id in the period. |
-| \--- | \--- |
 | Premium Amount (IDR) | Total premium value across leads, dynamically filtered by application status. |
-| \--- | \--- |
 | Avg Premium per Lead | Average premium generated per prospective lead. |
-| \--- | \--- |
 
 Page 2 : Product & Premium Performance
 
@@ -37,11 +32,8 @@ Focuses on product breakdown, category contributions, and average premium per po
 | Metrics Name | Definition |
 | :---- | :---- |
 | Top Category Based on Premium (Treemap) | Breakdown of total premium volume aggregated by insurance product category |
-| \--- | \--- |
 | Top Product Based on Premium (Bar Charts) | Ranking of individual insurance products by total premium volume and average premium per policy. |
-| \--- | \--- |
 | Cumulative Loading Amount by Product (Waterfall Chart) | Cumulative running sum of additional premium loading or discounts across all insurance products leading to the grand total. |
-| \--- | \--- |
 
 Page 3 : Customer Profile & Distribution Channel
 
@@ -50,25 +42,19 @@ Focuses on customer demographics, income-age distributions, occupation mix, and 
 | Metrics Name | Definition |
 | :---- | :---- |
 | Income vs Age Group Distribution (Heatmap / Matrix) | Premium contribution matrix segmenting customers by income levels and age brackets. |
-| \--- | \--- |
 | Customer Distribution by Occupation (Bar Chart) | Total count of distinct customers categorized by their primary occupation. |
-| \--- | \--- |
 | Agent Performance (Stacked Bar Chart) | Ranking of top-performing sales agents based on total distinct leads processed, broken down by application status stages. |
-| \--- | \--- |
 | Branch Performance (Bar Chart by Region) | Total premium amount generated across different bank branches, grouped by geographic regions. |
-| \--- | \--- |
 
 4. Repository Structure
 
-leads-bancassurance-performance/
+tableau-leads-bancassurance-portfolio/
 
 ├── Assets/ \# Dashboard screenshots and preview images
 │   ├── 01_executive_summary.png
 │   ├── 02_product_and_premium_performance.png
 │   └── 03_customer_profile_and_distribution_channel.png
-
 ├── data\_dictionary.md/ \# Schema and column definitions
-
 ├── README.md \# Project documentation
 
 5. How to Access & Explore
