@@ -62,7 +62,10 @@ Focuses on customer demographics, income-age distributions, occupation mix, and 
 
 leads-bancassurance-performance/
 
-├── assets/ \# Dashboard screenshots and preview images
+├── Assets/ \# Dashboard screenshots and preview images
+│   ├── 01_executive_summary.png
+│   ├── 02_product_and_premium_performance.png
+│   └── 03_customer_profile_and_distribution_channel.png
 
 ├── data\_dictionary.md/ \# Schema and column definitions
 
